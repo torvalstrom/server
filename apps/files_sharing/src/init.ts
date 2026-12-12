@@ -10,6 +10,7 @@ import { action as openInFilesAction } from './files_actions/openInFilesAction.t
 import { action as rejectShareAction } from './files_actions/rejectShareAction.ts'
 import { action as restoreShareAction } from './files_actions/restoreShareAction.ts'
 import { action as sharingStatusAction } from './files_actions/sharingStatusAction.ts'
+import { action as stopSharingAction } from './files_actions/stopSharingAction.ts'
 import { registerAccountFilter } from './files_filters/AccountFilter.ts'
 import registerNoteToRecipient from './files_headers/noteToRecipient.ts'
 import { entry as newFileRequest } from './files_newMenu/newFileRequest.ts'
@@ -32,6 +33,7 @@ registerFileAction(openInFilesAction)
 registerFileAction(rejectShareAction)
 registerFileAction(restoreShareAction)
 registerFileAction(sharingStatusAction)
+registerFileAction(stopSharingAction)
 
 registerAccountFilter()
 
